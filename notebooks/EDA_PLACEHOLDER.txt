@@ -1,0 +1,1 @@
+EDA notebook placeholder. Use Jupyter to explore data and save cleaned CSV to data/processed/clean.csv
