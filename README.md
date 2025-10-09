@@ -36,33 +36,33 @@ The goal is to predict **potential machine failures** based on sensor readings, 
 | **Version Control** | Git & GitHub |
 
 ---
-
 ## 📂 Project Structure
 
+```bash
 industrial-failure-prediction/
 │
-├── app/ # Streamlit app
-│ └── app.py
+├── app/                     # Streamlit app
+│   └── app.py
 │
-├── data/ # Datasets (raw and processed)
-│ ├── raw/
-│ │ └── sensor.csv
-│ └── processed/
-│ └── clean.csv
+├── data/                    # Datasets (raw and processed)
+│   ├── raw/
+│   │   └── sensor.csv
+│   └── processed/
+│       └── clean.csv
 │
-├── models/ # Trained models
-│ ├── rf_model.pkl
-│ └── xgb_model.json
+├── models/                  # Trained models
+│   ├── rf_model.pkl
+│   └── xgb_model.json
 │
-├── notebooks/ # EDA and model training notebooks
-│ ├── EDA.ipynb
-│ └── model_training.ipynb
+├── notebooks/               # EDA and model training notebooks
+│   ├── EDA.ipynb
+│   └── model_training.ipynb
 │
-├── requirements.txt # Dependencies
+├── requirements.txt         # Dependencies
 ├── LICENSE
 └── README.md
 
----
+```
 
 ## 🔬 Workflow Summary
 
